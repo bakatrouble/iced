@@ -23,8 +23,8 @@ x11 = ["winit/x11", "window_clipboard/x11"]
 wayland = ["winit/wayland", "winit/wayland-dlopen", "winit/wayland-csd-adwaita", "window_clipboard/wayland"]
 
 [dependencies]
-iced_debug.workspace = true
-iced_program.workspace = true
+iced_debug = "0.14.0"
+iced_program = "0.14.0"
 
 log.workspace = true
 rustc-hash.workspace = true
